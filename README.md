@@ -15,6 +15,8 @@ TSAD extends the densification stage of 3D Gaussian Splatting with per-Gaussian 
 | Kewei Yang (杨可薇) | Shanghai University | [914273062@qq.com](mailto:914273062@qq.com) |
 | Longshuo Ma (马龙硕) | Shanghai University | [mls_0220@qq.com](mailto:mls_0220@qq.com) |
 | Xin Liu (刘欣) | Shanghai University | [3255809266@qq.com](mailto:3255809266@qq.com) |
+| Weizhun Li (李唯准) | Shanghai University | [bjingnlwz@163.com](mailto:bjingnlwz@163.com) |
+| Fuyi Zhang (张福怡) | Shanghai University | [2431354092@qq.com](mailto:2431354092@qq.com) |
 
 ## Repository layout
 
