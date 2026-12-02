@@ -1,0 +1,8 @@
+# Additional packages imported by the supplied analysis utilities.
+# Install in the upstream 3DGS environment. These are NOT validated version pins.
+numpy
+scipy
+opencv-python
+matplotlib
+Pillow
+plyfile
