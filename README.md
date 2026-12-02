@@ -8,6 +8,14 @@ TSAD extends the densification stage of 3D Gaussian Splatting with per-Gaussian 
 
 **Release status:** source-code preparation. The supplied archive contains implementation and experiment utilities, but does not include datasets, trained checkpoints, raw experiment results, or an exact environment lockfile. The original upstream 3DGS revision and paper bibliographic metadata have not yet been supplied. End-to-end reproduction has not been verified for this release.
 
+## Contributors
+
+| Name | Affiliation | Email |
+| --- | --- | --- |
+| Kewei Yang (杨可薇) | Shanghai University | [914273062@qq.com](mailto:914273062@qq.com) |
+| Longshuo Ma (马龙硕) | Shanghai University | [mls_0220@qq.com](mailto:mls_0220@qq.com) |
+| Xin Liu (刘欣) | Shanghai University | [3255809266@qq.com](mailto:3255809266@qq.com) |
+
 ## Repository layout
 
 ```text
@@ -132,7 +140,7 @@ The repository also includes a local LAS comparator. Its implementation and bibl
 
 No benchmark scores or pretrained models are claimed by this repository release. Historical observations in source comments have not been independently verified during packaging.
 
-The paper title is **Thin-structure-aware densification for 3D Gaussian Splatting**. Authors, venue, publication year, and paper URL/DOI are pending confirmation. A formal BibTeX entry will be added once these fields are confirmed; no placeholder author list or publication claim is provided.
+The paper title is **Thin-structure-aware densification for 3D Gaussian Splatting**. The contributors and their affiliation are listed above. The formal paper author list, venue, publication year, and paper URL/DOI are pending confirmation. A formal BibTeX entry will be added once these fields are confirmed; no placeholder author list or publication claim is provided.
 
 ## Acknowledgments and licensing
 
